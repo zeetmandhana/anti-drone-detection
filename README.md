@@ -9,10 +9,6 @@ Real-time drone detection, tracking, and lock-on system built with **YOLOv8m**, 
 > please get in touch (see [Contact](#contact)).
 
 <p align="center">
-  <img src="assets/demo_outputs/demo.gif" width="80%" alt="Live drone detection and tracking demo"/>
-</p>
-
-<p align="center">
   <img src="assets/demo_outputs/birds_and_drone.jpg" width="45%" alt="Drone detected among birds"/>
   <img src="assets/demo_outputs/birds_rejected.jpg" width="45%" alt="Birds correctly classified, not flagged as drones"/>
 </p>
